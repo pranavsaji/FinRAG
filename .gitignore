@@ -1,0 +1,61 @@
+# --- OS / Editor crap ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# --- Python / build ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Virtualenvs ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Notebooks caches ---
+.ipynb_checkpoints/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Local env & keys ---
+.env
+.env.*     # e.g., .env.local
+
+# --- App outputs / temp ---
+tables_out/
+**/tables_out/
+tmp/
+temp/
+*.log
+
+# --- Data you don’t want in git (uploaded files, local exports, big binaries) ---
+uploads/
+data/
+*.xlsx
+*.csv
+*.parquet
+*.mp4
+*.zip
+
+# --- Neo4j dumps/logs (if you export locally) ---
+*.dump
+neo4j/
+neo4j-data/
+neo4j-logs/
+
+# --- Keep config that must be versioned ---
+!patterns.yml
+!.env.example

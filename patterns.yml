@@ -1,0 +1,6 @@
+# patterns.yml
+revenue: ["^net\\s*sales$", "^revenue$", "^sales$", "^total\\s*revenue$"]
+gross_profit: ["^gross\\s*profit$"]
+ebitda_reported: ["^reported\\s*ebitda$", "^ebitda\\s*\\(reported\\)$", "^ebitda$"]
+ebitda_adjusted: ["^adjusted\\s*ebitda$", "^ebitda\\s*\\(adjusted\\)$"]
+working_capital: ["^working\\s*capital$", "^reported\\s*working\\s*capital$"]
